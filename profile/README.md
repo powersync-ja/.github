@@ -73,7 +73,7 @@ Have an idea for a new feature or improvement? Head over to [our public roadmap]
 Want to make technical proposals? Join the conversations in our [Proposal Discussions](https://github.com/orgs/powersync-ja/discussions/categories/proposals) where you can share your thoughts on existing proposals or offer new ones.
 
 ## Company & team
-PowerSync is a product of the software company JourneyApps. Learn more about the company [here](https://www.powersync.com/company).
+The PowerSync team has deep expertise and an extensive track record with sync protocols at scale. PowerSync serves both Fortune 500s and startups alike. We are a global team headquartered in Denver, Colorado. Learn more about the team [here](https://powersync.com/team).
 
 ## Contributing
 See the [Community Code of Conduct](https://www.powersync.com/community-code-of-conduct) for our community pledge, standards, responsibilities and guidelines.
